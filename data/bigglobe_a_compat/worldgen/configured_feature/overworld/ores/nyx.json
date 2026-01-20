@@ -1,0 +1,16 @@
+{
+	"type": "bigglobe:ore",
+	"config": {
+		"seed": "nyx",
+		"blocks": {
+			"minecraft:deepslate":"vs_clockwork:nyx"
+		},
+		"chance": "2 ^ (-2.34 - 0.0001 * (y - ((world_traits.`bigglobe:deep_dark_min_y`-256)/2)) ^ 2)",
+		"radius": {
+			"type": "average",
+			"min": 1.0,
+			"max": 8.0,
+			"average": 4.5
+		}
+	}
+}

@@ -1,0 +1,26 @@
+{
+	"type": "bigglobe:ore",
+	"config": {
+		"seed": "magnetite",
+		"blocks": {
+			"minecraft:stone":             "create_new_age:magnetite_block",
+			"minecraft:cobblestone":       "create_new_age:magnetite_block",
+			"minecraft:andesite":          "create_new_age:magnetite_block",
+			"minecraft:polished_andesite": "create_new_age:magnetite_block",
+			"minecraft:diorite":           "create_new_age:magnetite_block",
+			"minecraft:polished_diorite":  "create_new_age:magnetite_block",
+			"minecraft:granite":           "create_new_age:magnetite_block",
+			"minecraft:polished_granite":  "create_new_age:magnetite_block",
+			"minecraft:deepslate":         "create_new_age:magnetite_block"
+		},
+		"chance": {
+			"template": "bigglobe:ores/exponential",
+			"inputs": {
+				"delay": "512.0L",
+				"peak":  "0.75L",
+				"limit": "0.25L"
+			}
+		},
+		"radius": 1.0
+	}
+}

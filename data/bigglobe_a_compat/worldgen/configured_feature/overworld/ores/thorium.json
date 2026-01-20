@@ -1,0 +1,31 @@
+{
+	"type": "bigglobe:ore",
+	"config": {
+		"seed": "thorium",
+		"blocks": {
+			"minecraft:stone":             "create_new_age:thorium_ore",
+			"minecraft:cobblestone":       "create_new_age:thorium_ore",
+			"minecraft:andesite":          "create_new_age:thorium_ore",
+			"minecraft:polished_andesite": "create_new_age:thorium_ore",
+			"minecraft:diorite":           "create_new_age:thorium_ore",
+			"minecraft:polished_diorite":  "create_new_age:thorium_ore",
+			"minecraft:granite":           "create_new_age:thorium_ore",
+			"minecraft:polished_granite":  "create_new_age:thorium_ore",
+			"minecraft:deepslate":         "create_new_age:thorium_ore"
+		},
+		"chance": {
+			"template": "bigglobe:ores/exponential",
+			"inputs": {
+				"delay": "512.0L",
+				"peak":  "0.75L",
+				"limit": "0.25L"
+			}
+		},
+		"radius": {
+			"type": "average",
+			"min": 2.5,
+			"max": 8.0,
+			"average": 3.5
+		}
+	}
+}

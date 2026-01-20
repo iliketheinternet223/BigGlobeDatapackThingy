@@ -1,0 +1,13 @@
+{
+	"replace": false,
+	"values": [
+		"bigglobe_a_compat:overworld/ores/zinc",
+		"bigglobe_a_compat:overworld/ores/lead",
+		"bigglobe_a_compat:overworld/ores/lithium",
+		"bigglobe_a_compat:overworld/ores/wanderlite",
+		"bigglobe_a_compat:overworld/ores/nyx",
+		"bigglobe_a_compat:overworld/ores/magnetite",
+		"bigglobe_a_compat:overworld/ores/thorium",
+		"bigglobe_a_compat:overworld/ores/nickel"
+	]
+}
